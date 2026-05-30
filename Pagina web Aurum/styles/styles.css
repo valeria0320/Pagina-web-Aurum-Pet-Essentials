@@ -1,0 +1,219 @@
+/* VARIABLES DE COLORES TIERRA Y DISEÑO PREMIUM */
+:root {
+    --bg-color: #FDFBF7;         /* Blanco lino / Arena muy suave */
+    --text-dark: #3E3835;        /* Café tierra oscuro (evitamos el negro puro) */
+    --accent-terracota: #C58B73;   /* Terracota suave para resaltar líneas y enlaces */
+    --accent-gold: #D4AF37;      /* Toque dorado elegante */
+    --card-bg: #F5EFEB;          /* Beige suave para los fondos de imagen */
+}
+
+/* ESTILOS GENERALES Y RESETEO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cormorant Garamond', serif;
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    line-height: 1.6;
+    font-size: 1.15rem; /* Optimizado para que las fuentes Serif se leen perfecto */
+}
+
+/* MENÚ DE NAVEGACIÓN */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background-color: var(--bg-color);
+}
+
+.logo {
+    /* AJUSTE PARA EL LOGO EN IMAGEN */
+.logo-img {
+    height: 50px; /* Puedes cambiar este número (ej: 60px o 70px) según qué tan grande quieras que se vea */
+    width: auto;  /* Esto hace que no se deforme y mantenga la proporción */
+    display: block;
+}
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: var(--text-dark);
+    margin-left: 25px;
+    font-size: 1.05rem;
+    transition: color 0.3s ease;
+}
+
+.navbar nav a:hover {
+    color: var(--accent-terracota);
+}
+
+/* SECCIÓN HERO (BIENVENIDA) */
+.hero {
+    height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+    background-color: var(--card-bg); 
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    font-weight: 300;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    max-width: 650px;
+    margin: 0 auto 35px auto;
+    font-weight: 300;
+    font-style: italic;
+}
+
+/* BOTÓN DE ACCIÓN MINIMALISTA (WHATSAPP) */
+.btn-primary {
+    display: inline-block;
+    padding: 14px 35px;
+    background-color: var(--text-dark);
+    color: var(--bg-color);
+    text-decoration: none;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-terracota);
+}
+
+/* SECCIÓN PROPUESTA DE VALOR */
+.valores {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 90px 8%;
+    gap: 40px;
+}
+
+.valor-card {
+    flex: 1;
+    min-width: 260px;
+    background-color: #ffffff;
+    padding: 45px 30px;
+    text-align: center;
+    border-radius: 4px;
+    box-shadow: 0 4px 20px rgba(62, 56, 53, 0.02); /* Sombra súper delicada */
+}
+
+.valor-card .icono {
+    font-size: 2.2rem;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.valor-card h3 {
+    font-weight: 600;
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.valor-card p {
+    font-size: 1.05rem;
+    font-weight: 300;
+}
+
+/* SECCIÓN CATÁLOGO DE PRODUCTOS */
+.catalogo {
+    padding: 90px 8%;
+    background-color: var(--bg-color);
+    text-align: center;
+}
+
+.seccion-titulo {
+    font-size: 2.8rem;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.seccion-subtitulo {
+    font-size: 1.2rem;
+    font-style: italic;
+    font-weight: 300;
+    margin-bottom: 60px;
+    color: #7A726E;
+}
+
+/* REJILLA INTELIGENTE (GRID) */
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.producto-card {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 4px;
+    text-align: left;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 15px rgba(62, 56, 53, 0.02);
+}
+
+.producto-card:hover {
+    transform: translateY(-5px); /* Pequeño levante interactivo */
+}
+
+/* Espacio reservado para las futuras imágenes */
+.producto-imagen-placeholder {
+    height: 280px;
+    background-color: var(--card-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    margin-bottom: 20px;
+    border-radius: 2px;
+}
+
+.producto-card h3 {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 5px;
+    color: var(--text-dark);
+}
+
+.producto-linea {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--accent-terracota);
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.producto-descripcion {
+    font-size: 1.05rem;
+    font-weight: 300;
+    line-height: 1.5;
+    color: #5C5552;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    text-align: center;
+    padding: 50px;
+    background-color: var(--text-dark);
+    color: var(--bg-color);
+    font-size: 0.95rem;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
